@@ -9,8 +9,10 @@ import (
 )
 
 func main() {
-	weight := 84.6
-	height := 1.87
+	//	weight := 84.6
+	//	height := 1.87
+	weight := 75.0
+	height := 1.75
 
 	// дневная активность
 	input := []string{
